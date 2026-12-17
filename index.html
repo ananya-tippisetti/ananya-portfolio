@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a0910">
+  <meta name="description" content="Ananya Tippisetti — Master of Computer Science student at Illinois Tech building AI, computer vision and data science projects.">
+  <title>Ananya Tippisetti | AI & Data Science</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <header class="header">
+    <nav class="nav wrap" aria-label="Main navigation">
+      <a class="wordmark" href="#top" aria-label="Ananya Tippisetti, home"><span class="mark">at<span>.</span></span><span class="mark-name">ANANYA<br>TIPPISETTI</span></a>
+      <button class="menu-button" type="button" aria-label="Toggle navigation" aria-controls="nav-links" aria-expanded="false"><span></span><span></span></button>
+      <div class="nav-links" id="nav-links">
+        <a href="#work">Work</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#contact" class="nav-contact">Contact <span aria-hidden="true">↗</span></a>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> MCS STUDENT · ILLINOIS TECH</p>
+        <h1 id="hero-title">Hi, I'm Ananya<span class="accent">.</span><br><span class="gradient-text">I build with AI.</span></h1>
+        <p class="hero-intro">I'm a computer science graduate student exploring how AI, data, and thoughtful engineering can turn complex problems into useful tools.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#work">Explore my work <span aria-hidden="true">↘</span></a>
+          <a class="button secondary" href="https://github.com/ananya-tippisetti" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="warp-grid"></div><div class="orb-glow"></div>
+        <div class="orb"><div class="orb-core"></div><div class="ring r1"></div><div class="ring r2"></div><div class="ring r3"></div><div class="orbit-dot"></div></div>
+        <div class="visual-label vl1"><i></i> AI SYSTEMS</div><div class="visual-label vl2"><i></i> COMPUTER VISION</div><div class="visual-label vl3"><i></i> DATA SCIENCE</div>
+      </div>
+      <div class="hero-foot"><span>BASED IN CHICAGO, IL</span></div>
+    </section>
+
+    <section class="section wrap" id="work" aria-labelledby="work-title">
+      <div class="section-head"><div><p class="eyebrow">SELECTED WORK</p><h2 id="work-title">Ideas into <span>systems.</span></h2></div><p class="section-aside">Projects that turn machine learning, computer vision and analytics into hands-on software.</p></div>
+      <div class="featured project-card">
+        <div class="feature-copy">
+          <p class="project-kicker"><span class="project-dot"></span> FEATURED PROJECT</p>
+          <h3>QueryMind<span class="accent">.</span></h3>
+          <p class="project-lede">Conversational analytics for CSV data.</p>
+          <p>Ask questions in plain language, inspect the generated SQL or statistical method, and explore local results through interactive charts. Built as a local-first analytics application with a validated query pipeline.</p>
+          <ul class="tags" aria-label="Technologies"><li>Python</li><li>FastAPI</li><li>Groq</li><li>DuckDB</li><li>SQLGlot</li></ul>
+          <a class="project-link" href="https://github.com/ananya-tippisetti/QueryMind" target="_blank" rel="noopener noreferrer">View repository <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="feature-art" aria-label="Illustrative QueryMind workflow: natural language question to validated SQL, local execution, and results">
+          <div class="mock-top"><div class="mock-dots"><i></i><i></i><i></i></div><span>QUERYMIND / WORKFLOW</span></div>
+          <div class="mock-body">
+            <div class="mock-query"><span class="mock-label">NATURAL LANGUAGE</span><strong>How many rides are there per route?</strong></div>
+            <div class="mock-arrow">↓</div>
+            <div class="mock-code"><span class="mock-label">VALIDATED SQL</span><code><b>SELECT</b> route, <b>COUNT</b>(*)<br><b>FROM</b> rides<br><b>GROUP BY</b> route;</code></div>
+            <div class="mock-results"><div><span class="mock-label">SAMPLE RESULT</span><strong>12 rides</strong></div><div class="bars" aria-hidden="true"><i></i><i></i><i></i></div></div>
+          </div>
+          <span class="art-note">Illustrative workflow · synthetic sample</span>
+        </div>
+      </div>
+      <div class="project-grid">
+        <article class="project-card small-card">
+          <div class="card-graphic canvas-art" aria-hidden="true"><span class="canvas-toolbar"><i></i><i></i><i></i><i></i></span><div class="gesture-line"></div><div class="gesture-point"></div><span class="graphic-caption">GESTURE → STROKE</span></div>
+          <div class="card-content"><p class="project-kicker">COMPUTER VISION</p><h3>AirCanvas-CV</h3><p>Real-time fingertip tracking transforms webcam gestures into colorful digital strokes using OpenCV and MediaPipe.</p><ul class="tags"><li>OpenCV</li><li>MediaPipe</li><li>Python</li></ul><a class="project-link" href="https://github.com/ananya-tippisetti/AirCanvas-CV" target="_blank" rel="noopener noreferrer">View repository <span aria-hidden="true">↗</span></a></div>
+        </article>
+        <article class="project-card small-card">
+          <div class="card-graphic transit-art" aria-hidden="true"><div class="city-grid"></div><div class="transit-line l1"></div><div class="transit-line l2"></div><div class="transit-line l3"></div><div class="map-marker m1"></div><div class="map-marker m2"></div><div class="map-marker m3"></div><span class="graphic-caption">SPATIAL ANALYSIS / CHICAGO</span></div>
+          <div class="card-content"><p class="project-kicker">DATA SCIENCE · TEAM PROJECT</p><h3>Chicago Transit Exposure</h3><p>Graduate research on mobility-aware spatial crime-count estimation. My contribution focused on geographic coverage validation and investigating zero-crime query results.</p><ul class="tags"><li>R</li><li>Geospatial analysis</li><li>Spatial validation</li></ul><a class="project-link" href="https://github.com/ananya-tippisetti/chicago-transit-exposure-analysis" target="_blank" rel="noopener noreferrer">View team project <span aria-hidden="true">↗</span></a></div>
+        </article>
+        <article class="project-card small-card">
+          <div class="card-graphic heart-art" aria-hidden="true"><div class="data-grid"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="target-ring"><span>13</span><small>FEATURES</small></div><span class="graphic-caption">TABULAR DATA / PROTOTYPE</span></div>
+          <div class="card-content"><p class="project-kicker">ML PROTOTYPE</p><h3>Heart Disease Prediction</h3><p>A Streamlit prototype for exploring a 303-record classification dataset and numerical inputs. The current prediction logic is a placeholder; model training and evaluation are planned.</p><ul class="tags"><li>Python</li><li>pandas</li><li>Streamlit</li></ul><a class="project-link" href="https://github.com/ananya-tippisetti/Heart-Disease-Prediction" target="_blank" rel="noopener noreferrer">View prototype <span aria-hidden="true">↗</span></a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section wrap about-section" id="about" aria-labelledby="about-title">
+      <div><p class="eyebrow">ABOUT ME</p><h2 id="about-title">Always <span>learning.</span><br>Always building.</h2></div>
+      <div class="about-copy"><p>I'm Ananya Tippisetti, a Master of Computer Science student at Illinois Institute of Technology. My interests sit at the intersection of artificial intelligence, software engineering and data science.</p><p>I enjoy building practical applications that connect theory with real-world problems — from conversational analytics to computer vision. I'm currently developing my engineering skills through hands-on projects and graduate coursework.</p><div class="education"><div><span class="edu-label">GRADUATE EDUCATION</span><strong>Illinois Institute of Technology</strong><span>Master of Computer Science · Chicago</span></div><div><span class="edu-label">UNDERGRADUATE EDUCATION</span><strong>CMR College of Engineering &amp; Technology</strong><span>B.Tech · Computer Science &amp; Engineering (AI &amp; ML)</span></div></div></div>
+    </section>
+
+    <section class="section wrap" id="skills" aria-labelledby="skills-title">
+      <div class="section-head"><div><p class="eyebrow">TECHNICAL TOOLKIT</p><h2 id="skills-title">What I <span>work with.</span></h2></div></div>
+      <div class="skill-grid">
+        <article class="skill-card"><h3>AI &amp; Machine Learning</h3><ul class="skill-list"><li>LLM integration</li><li>Prompt &amp; context engineering</li><li>Computer vision</li><li>OpenCV · MediaPipe</li></ul></article>
+        <article class="skill-card"><h3>Data &amp; Analytics</h3><ul class="skill-list"><li>Python · R · SQL</li><li>pandas · NumPy · SciPy</li><li>DuckDB · SQLGlot</li><li>Spatial data validation</li></ul></article>
+        <article class="skill-card"><h3>Software Engineering</h3><ul class="skill-list"><li>FastAPI · REST APIs</li><li>Streamlit · Web interfaces</li><li>Git · GitHub</li><li>Testing &amp; documentation</li></ul></article>
+      </div>
+    </section>
+    <section class="section wrap" id="contact" aria-labelledby="contact-title">
+      <div class="contact-panel"><div><p class="eyebrow">LET'S CONNECT</p><h2 id="contact-title">Let's build<br><span>something useful.</span></h2><p>Interested in AI/ML, data science and software engineering internships and collaborations.</p></div><a class="button primary" href="https://github.com/ananya-tippisetti" target="_blank" rel="noopener noreferrer">Find me on GitHub <span aria-hidden="true">↗</span></a></div>
+    </section>
+  </main>
+  <footer class="footer wrap"><a href="#top" class="wordmark"><span class="mark">at<span>.</span></span><span class="mark-name">ANANYA TIPPISETTI</span></a><a href="#top" class="back-top">Back to top ↑</a></footer>
+</body>
+</html>
